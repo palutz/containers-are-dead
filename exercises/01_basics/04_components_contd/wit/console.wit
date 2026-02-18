@@ -1,0 +1,5 @@
+package workshop::console;
+
+world console {
+    import wasi:random/random@0.2.7;
+  }
